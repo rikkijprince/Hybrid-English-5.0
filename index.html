@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online English Classes — Rikki J. Prince</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Online English Classes</h1>
+  <p class="tagline">One-to-one classes with Rikki J. Prince — 55 minutes, €30.</p>
+  <nav id="nav"></nav>
+</header>
+
+<main>
+  <p id="notice" class="notice" hidden></p>
+
+  <section id="view-home">
+    <p>Book a private online English class at a time that suits you.
+       Choose a slot, pay securely by card, and the class is confirmed
+       in the calendar straight away.</p>
+    <ul>
+      <li>55-minute one-to-one session</li>
+      <li>€30 per class, paid securely via Stripe</li>
+      <li>Times shown in Europe/Madrid time</li>
+    </ul>
+    <button id="cta-book">Book a class</button>
+  </section>
+
+  <section id="view-auth" hidden>
+    <h2 id="auth-title">Sign in</h2>
+    <form id="auth-form">
+      <label id="name-field" hidden>Your name
+        <input type="text" id="auth-name" autocomplete="name">
+      </label>
+      <label>Email
+        <input type="email" id="auth-email" required autocomplete="email">
+      </label>
+      <label>Password
+        <input type="password" id="auth-password" required minlength="8" autocomplete="current-password">
+      </label>
+      <button type="submit" id="auth-submit">Sign in</button>
+      <p class="error" id="auth-error"></p>
+    </form>
+    <p><a href="#" id="auth-toggle">New here? Create an account</a></p>
+  </section>
+
+  <section id="view-slots" hidden>
+    <h2>Choose a time</h2>
+    <p>55-minute one-to-one class, €30. Times are Europe/Madrid.</p>
+    <div id="slot-list"></div>
+    <p class="error" id="slot-error"></p>
+  </section>
+
+  <section id="view-bookings" hidden>
+    <h2>My bookings</h2>
+    <div id="booking-list"></div>
+  </section>
+</main>
+
+<footer><p>Questions? Email <a href="mailto:rikkijprince@gmail.com">rikkijprince@gmail.com</a></p></footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
